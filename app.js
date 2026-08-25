@@ -30,25 +30,6 @@
     a.addEventListener("click", closeMenu);
   });
 
-  // ---------- Contact form -> mailto ----------
-  var form = document.getElementById("contactForm");
-  if (form) {
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var navn = document.getElementById("navn").value.trim();
-      var epost = document.getElementById("epost").value.trim();
-      var beskjed = document.getElementById("beskjed").value.trim();
-
-      var subject = "Henvendelse fra nettsiden - " + navn;
-      var body = beskjed + "\n\nFra: " + navn + " (" + epost + ")";
-      var mailto = "mailto:123regnskap@gmail.com" +
-        "?subject=" + encodeURIComponent(subject) +
-        "&body=" + encodeURIComponent(body);
-
-      window.location.href = mailto;
-    });
-  }
-
   // ---------- Scroll reveals ----------
   // CSS transitions + IntersectionObserver drive the actual reveal so content
   // always lands in its final visible state even if a JS animation frame is
